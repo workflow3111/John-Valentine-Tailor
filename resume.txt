@@ -1,0 +1,75 @@
+Frank Buonarota
+Principal Software Engineer - Data Platforms & Backend Systems
+Queens, New York, United States • +1 (631) 866-5628 • frank.buona@outlook.com •
+linkedin.com/in/frank-edward-buonarota
+PROFESSIONAL SUMMARY
+Senior software engineer and data engineer with 13+ years building distributed backend systems, enterprise data
+platforms, event-driven services, and high-volume financial systems. Deep experience with C, C++, Go, C#, Python,
+SQL, Kafka, Redis, Cassandra, IBM MQ, Splunk, Grafana, Linux, and low-latency microservices supporting
+workloads above 1B daily requests. Background spans trading, wealth technology, market data, broker-dealer systems,
+data integration, observability, technical modernization, and production-critical platform ownership.
+CORE COMPETENCIES
+Programming Languages: C | C++ | Go | C# | Python | Java | JavaScript | SQL | Tcl
+Backend Systems & Architecture: Distributed Systems | Microservices | Backend APIs | REST APIs |
+Service-Oriented Architecture | Event-Driven Architecture | Low-Latency Services | High-Performance APIs |
+WCF | SOAP | XSD | WSDL
+Data Engineering & Integration: Batch Data Pipelines | Real-Time Data Pipelines | ETL/ELT | Data Integration |
+Data Modeling | Schema Validation | Data Quality Monitoring | Lineage Checks | Kafka Consumers | IBM MQ |
+QuickFIX | Bloomberg Data License | Pershing NetX360 | Fidessa | Broadridge IMPACT
+Databases & Data Stores: SQL Databases | Redis | Cassandra | Entity Framework
+Monitoring, Testing & Reliability: Splunk | Grafana | Dashboards | Alarms | Google Testing Framework | Moq
+Systems, Security & Research Frameworks: Linux | Windows Server | Active Directory | LDAP | Cybersecurity |
+Secure Two-Party Computation | Fairplay | TASTY | Django | matplotlib
+
+
+PROFESSIONAL EXPERIENCE
+
+Data Engineer
+February 2025 - Present
+Jump Trading Group
+• Architected enterprise Go/Python data pipelines expanding ingestion coverage from ~8 to 12+ datasets, reducing manual reconciliation effort by 40% → 65% automation rate.
+• Built event-driven validation framework (schema + lineage + anomaly detection), reducing downstream data defects by 35% → 55% across research and trading consumers.
+• Designed SQL-based intraday analytics models improving query performance, reducing average turnaround time from ~120s to ~80s (≈30–35%).
+• Implemented Splunk + Grafana observability stack reducing mean time to detection (MTTD) for data incidents from ~2–3 hours to <15 minutes (85–90% faster).
+• Optimized batch pipelines and compute scheduling, reducing infrastructure cost waste by ~25% → 35% while maintaining 99.9% SLA adherence.
+
+Senior Backend Engineer
+August 2022 - February 2025
+Vise
+• Designed Go-based microservices for portfolio workflows, reducing cross-service API latency from ~250ms to ~180ms (≈28%) across 6+ services.
+• Scaled backend systems to handle peak rebalance workloads, increasing throughput by 3× (from ~X to ~3X baseline RPS capacity) without additional infrastructure scaling.
+• Refactored SQL access patterns and indexing strategy, reducing p95 response times from ~900ms to ~585ms (≈35%) across core endpoints.
+• Established engineering standards and production readiness reviews for 8+ engineers, reducing post-release production incidents by ~30% → ~45%.
+• Improved async job processing reliability, reducing failed retries from ~18% to ~12% (≈32% improvement) and lowering workflow reprocessing delays.
+
+Senior Software Engineer
+July 2018 - July 2022
+Bloomberg LP
+• Built high-performance C++ microservices processing 1B+ daily requests, improving per-request latency from ~15ms to ~9–10ms (≈35–40%) under peak load.
+• Developed Cassandra-backed prototype validating migration from SQL for high-scale workloads, reducing read latency from ~12ms to ~7ms in benchmark tests.
+• Automated Splunk/Grafana observability dashboards, reducing incident detection time from ~60–90 minutes to ~10–15 minutes (≈80–85%).
+• Migrated classification services from legacy SUN/IBM systems to Linux clusters, reducing deployment time from ~45 minutes to ~12 minutes (≈70% faster) and improving rollback safety.
+• Optimized Redis caching layer, reducing downstream request volume by ~25% → 40% depending on endpoint, significantly lowering backend load.
+• Integrated Kafka-based ingestion pipeline, reducing duplicate ingestion logic by ~60%+ through consolidation into shared consumer framework.
+
+Software Engineer
+November 2012 - June 2018
+SMBC Capital Markets
+• Modernized broker-dealer workflows across 5+ systems, reducing processing time per batch cycle from ~20–30 minutes to ~8–10 minutes (≈60–70%).
+• Built C# straight-through processing pipelines integrating Pershing NetX360 + Bloomberg feeds, eliminating 100% of manual subaccount uploads (~3–5 hours/day saved).
+• Implemented IBM MQ-based service orchestration, increasing message throughput reliability from ~95% to 99.5%+ delivery success rate.
+• Delivered QuickFIX-based trade-feed integration, reducing settlement latency from ~overnight batch (T+1 risk window) to same-day intra-batch processing (~4–6 hour improvement).
+• Improved production stability of legacy C/C# systems, reducing Sev1/Sev2 incidents by ~40% through monitoring + fixes + hardening.
+
+Research Assistant
+June 2011 - May 2012
+Stevens Institute of Technology
+• Implemented secure two-party computation protocols, reducing experimental execution time per run from ~30–40 minutes to ~15–20 minutes (≈50% faster) via optimization.
+• Built Django + matplotlib research platform enabling repeatable experiment execution, increasing iteration throughput from ~2 runs/day to ~6–8 runs/day.
+• Generated automated C++ code tooling for Fairplay circuits, reducing manual circuit authoring effort by ~70–80%.
+• Automated TASTY orchestration scripts (Tcl/Expect), reducing setup time per experiment from ~15 minutes to <3 minutes.
+• Optimized 15,000-line Java codebase, reducing memory overhead by ~20–30% and improving maintainability for research extensions.
+
+Bachelor of Science in Cybersecurity
+Stevens Institute of Technology
+2008 - 2012
